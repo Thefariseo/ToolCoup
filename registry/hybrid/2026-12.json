@@ -1,0 +1,3103 @@
+{
+ "issue": "2026-12",
+ "asof": "2026-12-06T16:00:37.775Z",
+ "window": [
+  "2026-12",
+  "2027-05"
+ ],
+ "horizon": 6,
+ "base_rate": 0.01575,
+ "analyst_model": "gpt-6-luna",
+ "method": "pooled in log-odds with prior weights model 0.7, market 0.2 (scaled by liquidity), analyst 0.1; learned adjustments in webdata/hybrid.json; extremised from the base rate by 1 + 0.1 (n - 1)",
+ "logw": {
+  "model": 0,
+  "market": 0,
+  "analyst": 0
+ },
+ "countries": [
+  {
+   "slug": "iran",
+   "name": "Iran",
+   "iso": "364",
+   "rank": 88,
+   "model": {
+    "p": 0.00788,
+    "lo": 0.00581,
+    "hi": 0.01106
+   },
+   "market": {
+    "p6": 0.184072584791437,
+    "volume": 180274.514576,
+    "n": 1,
+    "markets": [
+     {
+      "source": "Polymarket",
+      "question": "Iran coup attempt by December 31, 2026?",
+      "p": 0.02,
+      "months": 0.84,
+      "volume": 241128.58661500004,
+      "closes": "2027-01-01T04:59:00Z"
+     },
+     {
+      "source": "Polymarket",
+      "question": "Iran coup attempt by December 31, 2027?",
+      "p": 0.305,
+      "months": 12.83,
+      "volume": 180274.514576,
+      "closes": "2028-01-01T04:59:00Z"
+     }
+    ]
+   },
+   "analyst": {
+    "raw": 0.02382375487724832,
+    "samples": [
+     0.03,
+     0.018,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Iran’s long-lived leadership and autocratic system place it somewhat above the 1.57% base rate, but it has had no attempt since 2000. Protest concerns, economic strain and conflict raise risk only slightly: none of the headlines reports a mutiny, coup plot or security-elite split. Estimate: 2.5% for the window.",
+    "signals": [
+     {
+      "ref": "P4",
+      "reading": "Protest concerns add slight risk, but no security-force move is reported."
+     },
+     {
+      "ref": "P9",
+      "reading": "Inflation adds background pressure, not evidence of a coup attempt."
+     }
+    ],
+    "calibrated": 0.019378929222844052,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+      "outlet": "Reuters",
+      "date": "2026-12-01",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Iran denies involvement in Kuwait strike that killed two Italians",
+      "outlet": "Africanews",
+      "date": "2026-11-27",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Iran and its allied militias continue attacks on Iraq's Kurdistan - VOA",
+      "outlet": "Voice of America",
+      "date": "2026-10-09",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+      "outlet": "The Guardian",
+      "date": "2026-12-03",
+      "angle": "unrest"
+     },
+     {
+      "id": "P5",
+      "title": "Iran's Supreme Court upholds death sentence for another January 2026 protester - VOA",
+      "outlet": "Voice of America",
+      "date": "2026-12-03",
+      "angle": "unrest"
+     },
+     {
+      "id": "P6",
+      "title": "Lindsay and Craig Foreman back on hunger strike in Iran prison",
+      "outlet": "BBC",
+      "date": "2026-12-01",
+      "angle": "unrest"
+     },
+     {
+      "id": "P7",
+      "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+      "outlet": "Al Jazeera",
+      "date": "2026-11-29",
+      "angle": "unrest"
+     },
+     {
+      "id": "P8",
+      "title": "Iran’s Supreme Court Upholds Death Sentences of two protesters - VOA",
+      "outlet": "Voice of America",
+      "date": "2026-11-20",
+      "angle": "unrest"
+     },
+     {
+      "id": "P9",
+      "title": "Is Iran's out-of-control inflation leading to a nutrition crisis?",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-01",
+      "angle": "economy"
+     },
+     {
+      "id": "P10",
+      "title": "Iran's security crackdown on currency market Intensifies - VOA",
+      "outlet": "Voice of America",
+      "date": "2026-10-12",
+      "angle": "economy"
+     },
+     {
+      "id": "P11",
+      "title": "US F-16 pilot in good condition after fighter downed near Iran, US military says",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "military"
+     },
+     {
+      "id": "P12",
+      "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
+      "outlet": "Reuters",
+      "date": "2026-11-30",
+      "angle": "military"
+     },
+     {
+      "id": "P13",
+      "title": "TV tonight: how Trump’s Iran attack affected British armed forces",
+      "outlet": "The Guardian",
+      "date": "2026-11-30",
+      "angle": "military"
+     },
+     {
+      "id": "P14",
+      "title": "Iran launches drone attacks against US military base in Bahrain",
+      "outlet": "The Guardian",
+      "date": "2026-11-15",
+      "angle": "military"
+     },
+     {
+      "id": "P15",
+      "title": "Iran says it targeted US military radar in Bahrain in retaliatory strike",
+      "outlet": "The Guardian",
+      "date": "2026-11-13",
+      "angle": "military"
+     },
+     {
+      "id": "P16",
+      "title": "Iran showcases missiles as military targets US army radar in Bahrain",
+      "outlet": "Africanews",
+      "date": "2026-11-13",
+      "angle": "military"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.016905528983447677,
+    "weights": {
+     "model": 0.7000000000000001,
+     "market": 0.20000000000000004,
+     "analyst": 0.10000000000000002
+    },
+    "n": 3,
+    "a": 1.2
+   }
+  },
+  {
+   "slug": "ukraine",
+   "name": "Ukraine",
+   "iso": "804",
+   "rank": 53,
+   "model": {
+    "p": 0.01446,
+    "lo": 0.01097,
+    "hi": 0.01952
+   },
+   "market": {
+    "p6": 0.0686970705018388,
+    "volume": 6491.401485,
+    "n": 1,
+    "markets": [
+     {
+      "source": "Polymarket",
+      "question": "Ukraine coup attempt by December 31, 2026?",
+      "p": 0.024,
+      "months": 0.84,
+      "volume": 163953.38747,
+      "closes": "2027-01-01T04:59:00Z"
+     },
+     {
+      "source": "Polymarket",
+      "question": "Ukraine coup attempt by December 31, 2027?",
+      "p": 0.13,
+      "months": 12.83,
+      "volume": 6491.401485,
+      "closes": "2028-01-01T04:59:00Z"
+     }
+    ]
+   },
+   "analyst": {
+    "raw": 0.0315582255961738,
+    "samples": [
+     0.025,
+     0.05,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Ukraine’s 2022 failed attempt and electoral-autocracy status put it above the 1.57% worldwide base rate, though that attempt is nearly five years old. The headlines describe Russian attacks and wartime escalation, not officers or elites moving against the government, so they warrant little additional change.",
+    "signals": [],
+    "calibrated": 0.0223255096499536,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "outlet": "The Guardian",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Twelve killed by Russian attacks on Ukraine, key dam targeted",
+      "outlet": "Reuters",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+      "outlet": "Associated Press",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "outlet": "BBC",
+      "date": "2026-12-03",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya",
+      "outlet": "Reuters",
+      "date": "2026-12-02",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine – video",
+      "outlet": "The Guardian",
+      "date": "2026-12-05",
+      "angle": "unrest"
+     },
+     {
+      "id": "P8",
+      "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
+      "outlet": "Associated Press",
+      "date": "2026-12-04",
+      "angle": "unrest"
+     },
+     {
+      "id": "P9",
+      "title": "Ukraine: Germany's Pistorius warns Russia against 'escalation' after strike damages embassy",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-03",
+      "angle": "unrest"
+     },
+     {
+      "id": "P10",
+      "title": "CCTV shows the moment Russia strikes shopping centre in Ukraine – video",
+      "outlet": "The Guardian",
+      "date": "2026-12-03",
+      "angle": "unrest"
+     },
+     {
+      "id": "P11",
+      "title": "Ukraine: CCTV captures moment Russian strike hits Kyiv shopping mall",
+      "outlet": "Africanews",
+      "date": "2026-12-03",
+      "angle": "unrest"
+     },
+     {
+      "id": "P12",
+      "title": "Several people killed in Russian strike on Ukraine bus station",
+      "outlet": "Al Jazeera",
+      "date": "2026-12-02",
+      "angle": "unrest"
+     },
+     {
+      "id": "P13",
+      "title": "Zelenskiy says Ukraine hit Russian explosives maker, other military targets",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "military"
+     },
+     {
+      "id": "P14",
+      "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
+      "outlet": "BBC",
+      "date": "2026-11-21",
+      "angle": "military"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.016944349072696818,
+    "weights": {
+     "model": 0.8226037813846978,
+     "market": 0.05988139270320252,
+     "analyst": 0.1175148259120997
+    },
+    "n": 3,
+    "a": 1.2
+   }
+  },
+  {
+   "slug": "niger",
+   "name": "Niger",
+   "iso": "562",
+   "rank": 1,
+   "model": {
+    "p": 0.09766,
+    "lo": 0.06943,
+    "hi": 0.12755
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.11502074640673307,
+    "samples": [
+     0.14,
+     0.09,
+     0.12
+    ],
+    "confidence": "low",
+    "rationale": "Niger’s recent failed coup attempt on August 29 and five attempts since 2000 put it well above the 1.57% base rate. The November soldier deaths were caused by an armed group, not a move against the government; the regional headlines offer no direct coup evidence. I therefore keep the estimate elevated but uncertain.",
+    "signals": [],
+    "calibrated": 0.04361557555870924,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Armed group kills 13 soldiers in western Niger attack, defense ministry says",
+      "outlet": "Associated Press",
+      "date": "2026-11-27",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Thirteen soldiers killed in southwest Niger in attack claimed by Islamic State",
+      "outlet": "Reuters",
+      "date": "2026-11-27",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Ecowas, Burkina Faso, Mali, Niger meeting: Wetin Alliance of Sahel States proposed cooperation wit Ecowas mean for West Africa",
+      "outlet": "BBC",
+      "date": "2026-10-18",
+      "angle": "region"
+     },
+     {
+      "id": "P4",
+      "title": "Niger and Chad’s drone-strike row exposes deep rifts in the Sahel",
+      "outlet": "The Africa Report",
+      "date": "2026-11-09",
+      "angle": "unrest"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.10422108528557948,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "guinea-bissau",
+   "name": "Guinea-Bissau",
+   "iso": "624",
+   "rank": 2,
+   "model": {
+    "p": 0.09466,
+    "lo": 0.07582,
+    "hi": 0.11653
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.18648759601982207,
+    "samples": [
+     0.18,
+     0.18,
+     0.2
+    ],
+    "confidence": "low",
+    "rationale": "Guinea-Bissau’s recent coup and history of repeated attempts put it far above the 1.58% worldwide six-month base rate. The junta’s election delay (P2/P3) and the reported sacking of a senior officer (P8) add some risk of elite or military fracture, but no headline reports a plot or mutiny. An attempt remains uncertain.",
+    "signals": [
+     {
+      "ref": "P8",
+      "reading": "Sacking a senior officer may signal or deepen military-elite tensions."
+     },
+     {
+      "ref": "P2",
+      "reading": "Extending junta rule by delaying elections could sharpen internal divisions."
+     }
+    ],
+    "calibrated": 0.057107436252703286,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Guinea-Bissau's military government defends postponement of elections",
+      "outlet": "Africanews",
+      "date": "2026-11-27",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Guinea-Bissau’s military junta postpones elections until 2028, extending its rule by two years",
+      "outlet": "Associated Press",
+      "date": "2026-11-26",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Guinea-Bissau delays elections, extending military-led transition a year after coup",
+      "outlet": "Reuters",
+      "date": "2026-11-26",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "Guinea-Bissau elections in doubt as Senegal urges military to ease restrictions",
+      "outlet": "Africanews",
+      "date": "2026-10-12",
+      "angle": "military"
+     },
+     {
+      "id": "P5",
+      "title": "Guinea-Bissau military leaders bar ousted president's return",
+      "outlet": "Reuters",
+      "date": "2026-10-02",
+      "angle": "military"
+     },
+     {
+      "id": "P6",
+      "title": "Guinea-Bissau military government blocks former President Embaló’s return",
+      "outlet": "Associated Press",
+      "date": "2026-10-02",
+      "angle": "military"
+     },
+     {
+      "id": "P7",
+      "title": "Guinea-Bissau's junta delays election for 2 years on anniversary of coup",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-26",
+      "angle": "transition"
+     },
+     {
+      "id": "P8",
+      "title": "Guinea-Bissau junta sacks senior officer close to ousted president Embaló",
+      "outlet": "Africanews",
+      "date": "2026-10-15",
+      "angle": "transition"
+     },
+     {
+      "id": "P9",
+      "title": "Guinea-Bissau junta blocks Embaló’s planned return, citing security concerns",
+      "outlet": "Africanews",
+      "date": "2026-10-02",
+      "angle": "transition"
+     },
+     {
+      "id": "P10",
+      "title": "Guinea-Bissau to investigate killing of rapper who criticised coup leaders",
+      "outlet": "Reuters",
+      "date": "2026-11-10",
+      "angle": "coup"
+     },
+     {
+      "id": "P11",
+      "title": "Guinea-Bissau to delay elections following last year's coup",
+      "outlet": "Reuters",
+      "date": "2026-10-08",
+      "angle": "coup"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.104762623626784,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "burkina-faso",
+   "name": "Burkina Faso",
+   "iso": "854",
+   "rank": 3,
+   "model": {
+    "p": 0.08527,
+    "lo": 0.06285,
+    "hi": 0.12783
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.1654120047758788,
+    "samples": [
+     0.15,
+     0.2,
+     0.15
+    ],
+    "confidence": "low",
+    "rationale": "Burkina Faso is far above the 1.57% worldwide six-month base rate: it is military-led, has a long record of attempts, and had a failed attempt in January 2026. The headlines offer no specific new plot, mutiny, or purge, so they do not materially change that elevated country-card risk.",
+    "signals": [],
+    "calibrated": 0.05331396515987318,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Burkina Faso's military leaders mark four years in power",
+      "outlet": "Africanews",
+      "date": "2026-10-01",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Ibrahim Traore: Human Rights Watch accuse Burkina Faso junta govment of targeting journalists, activists, and oppositions on exile",
+      "outlet": "BBC",
+      "date": "2026-11-19",
+      "angle": "transition"
+     },
+     {
+      "id": "P3",
+      "title": "Burkina Faso death penalty: Ibrahim Traore junta govment restore death penalty for terrorism, treason oda high crimes",
+      "outlet": "BBC",
+      "date": "2026-10-22",
+      "angle": "transition"
+     },
+     {
+      "id": "P4",
+      "title": "Burkina Faso’s junta lays claim to Thomas Sankara’s legacy",
+      "outlet": "The Africa Report",
+      "date": "2026-10-15",
+      "angle": "coup"
+     },
+     {
+      "id": "P5",
+      "title": "Ecowas, Burkina Faso, Mali, Niger meeting: Wetin Alliance of Sahel States proposed cooperation wit Ecowas mean for West Africa",
+      "outlet": "BBC",
+      "date": "2026-10-18",
+      "angle": "region"
+     },
+     {
+      "id": "P6",
+      "title": "Kungiyar AES ta Nijar Mali da Burkina Faso na tattaunawa da ECOWAS",
+      "outlet": "Deutsche Welle",
+      "date": "2026-10-18",
+      "angle": "region"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.09398864853174255,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "madagascar",
+   "name": "Madagascar",
+   "iso": "450",
+   "rank": 4,
+   "model": {
+    "p": 0.08021,
+    "lo": 0.06243,
+    "hi": 0.09793
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.10060534374906818,
+    "samples": [
+     0.12,
+     0.07,
+     0.12
+    ],
+    "confidence": "low",
+    "rationale": "Madagascar’s successful coup in October 2025 puts it well above the 1.57% worldwide baseline. P2 and P3 describe disappointment and authoritarianism under the military government, which modestly raise concern but do not report a coup plot, mutiny, or elite move against the government. P1 does not materially change the forecast.",
+    "signals": [
+     {
+      "ref": "P2",
+      "reading": "Public disillusionment with the military government is relevant background, but not evidence of an active attempt."
+     },
+     {
+      "ref": "P3",
+      "reading": "Continued authoritarianism after the coup adds modest instability risk, without reporting a new plot."
+     }
+    ],
+    "calibrated": 0.040590729014998675,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "US cautions Madagascar over growing military ties with Russia",
+      "outlet": "Africanews",
+      "date": "2026-11-11",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Madagascar's Gen Z 'betrayed' after ushering in military govt",
+      "outlet": "Africanews",
+      "date": "2026-09-26",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "A year after the military coup: Authoritarianism dashes Gen Z aspirations for a new Madagascar",
+      "outlet": "The Africa Report",
+      "date": "2026-10-30",
+      "angle": "coup"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.08553652338193672,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "central-african-republic",
+   "name": "Central African Republic",
+   "iso": "140",
+   "rank": 5,
+   "model": {
+    "p": 0.06474,
+    "lo": 0.04306,
+    "hi": 0.07787
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.04935932844325229,
+    "samples": [
+     0.05,
+     0.06,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "The Central African Republic sits above the 1.57% worldwide base rate: it has a repeated coup-attempt history, including an attempt in 2021, and the president has been in power nearly 10 years. The ICC conviction concerns a former militia commander, not a current move by security forces or ruling elites, so it does not materially change the estimate.",
+    "signals": [],
+    "calibrated": 0.028017064715156137,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "ICC convicts former Central African Republic militia commander of torture",
+      "outlet": "Associated Press",
+      "date": "2026-09-23",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.06633210550778289,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "sudan",
+   "name": "Sudan",
+   "iso": "729",
+   "rank": 6,
+   "model": {
+    "p": 0.06446,
+    "lo": 0.04785,
+    "hi": 0.08275
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.12937601962362494,
+    "samples": [
+     0.12,
+     0.15,
+     0.12
+    ],
+    "confidence": "low",
+    "rationale": "Sudan sits well above the 1.57% global six-month base rate: it is a closed autocracy with a failed coup attempt in 2023 and an ongoing war. The headlines show severe strain but no new coup plot, mutiny, or elite move against the government, so they change the estimate little.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Cost-of-living protests and their suppression indicate pressure, not a coup move."
+     },
+     {
+      "ref": "P10",
+      "reading": "Militia commanders defecting may destabilize the conflict, but is not evidence of an attempt to seize government."
+     }
+    ],
+    "calibrated": 0.046496620074724625,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Sudan's security forces disperse cost-of-living protests in Port Sudan",
+      "outlet": "Africanews",
+      "date": "2026-12-01",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Sudan’s military again detains International Criminal Court fugitive Haroun, lawyers say",
+      "outlet": "Associated Press",
+      "date": "2026-11-08",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Sudan army chief al-Burhan orders probe into airstrike that killed 72",
+      "outlet": "Africanews",
+      "date": "2026-10-13",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "Sudan foreign minister slams US over visa block on army chief",
+      "outlet": "Africanews",
+      "date": "2026-09-29",
+      "angle": "military"
+     },
+     {
+      "id": "P5",
+      "title": "Ethiopia’s army chief accuses Eritrea, Sudan and Egypt of supporting Tigray rebels",
+      "outlet": "Associated Press",
+      "date": "2026-09-28",
+      "angle": "military"
+     },
+     {
+      "id": "P6",
+      "title": "African Union, UN launch initiative to support South Sudan transition",
+      "outlet": "Africanews",
+      "date": "2026-11-30",
+      "angle": "transition"
+     },
+     {
+      "id": "P7",
+      "title": "South Sudan vote: UN warns political transition must hold beyond polling day",
+      "outlet": "Africanews",
+      "date": "2026-11-11",
+      "angle": "transition"
+     },
+     {
+      "id": "P8",
+      "title": "South Sudan president dissolves transitional government ahead of long-delayed elections",
+      "outlet": "Associated Press",
+      "date": "2026-09-23",
+      "angle": "transition"
+     },
+     {
+      "id": "P9",
+      "title": "Sudan's currency tumbles to new low as war hammers economy",
+      "outlet": "Reuters",
+      "date": "2026-10-21",
+      "angle": "economy"
+     },
+     {
+      "id": "P10",
+      "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+      "outlet": "Associated Press",
+      "date": "2026-11-30",
+      "angle": "violence"
+     },
+     {
+      "id": "P11",
+      "title": "Sudan and Ethiopia trade accusations over armed groups",
+      "outlet": "Africanews",
+      "date": "2026-11-16",
+      "angle": "violence"
+     },
+     {
+      "id": "P12",
+      "title": "UN peacekeepers failed to protect civilians before South Sudan massacre, Amnesty says",
+      "outlet": "Associated Press",
+      "date": "2026-11-12",
+      "angle": "violence"
+     },
+     {
+      "id": "P13",
+      "title": "South Sudan and UN failed to heed massacre warnings-Amnesty International",
+      "outlet": "Africanews",
+      "date": "2026-11-12",
+      "angle": "violence"
+     },
+     {
+      "id": "P14",
+      "title": "Rights group says paramilitary drone strike in Sudan killed 41 near Ethiopian border",
+      "outlet": "Associated Press",
+      "date": "2026-10-19",
+      "angle": "violence"
+     },
+     {
+      "id": "P15",
+      "title": "Sudan drone attacks kill 3 children in Khartoum, dozens of civilians in Kordofan",
+      "outlet": "Associated Press",
+      "date": "2026-10-19",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.07065871611075678,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "ethiopia",
+   "name": "Ethiopia",
+   "iso": "231",
+   "rank": 7,
+   "model": {
+    "p": 0.06407,
+    "lo": 0.04728,
+    "hi": 0.0778
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.055265270050184806,
+    "samples": [
+     0.06,
+     0.07,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "Ethiopia’s successful attempt in 2024 places it well above the 1.57% worldwide six-month base rate. Reports of heavy losses and heightened regional tensions add some military pressure, but none describes officers moving against the government, so the increase is limited. Estimate: 6%.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Claimed army losses may heighten pressure on the military, but are not evidence of a coup move."
+     },
+     {
+      "ref": "P2",
+      "reading": "The army chief’s accusations indicate regional strain, not an internal challenge to the government."
+     },
+     {
+      "ref": "P4",
+      "reading": "The AU warning reflects regional instability but no direct coup indicator."
+     }
+    ],
+    "calibrated": 0.029687286045248656,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Ethiopia's Tigray rebels claim to have inflicted heavy losses on army",
+      "outlet": "Africanews",
+      "date": "2026-11-03",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Ethiopia’s army chief accuses Eritrea, Sudan and Egypt of supporting Tigray rebels",
+      "outlet": "Associated Press",
+      "date": "2026-09-28",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Telecoms networks disrupted in Tigray as Ethiopia's military cites major losses by rebels",
+      "outlet": "Reuters",
+      "date": "2026-09-25",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "African Union urges Ethiopia, Eritrea and Egypt to refrain from actions that could undermine stability",
+      "outlet": "Reuters",
+      "date": "2026-10-01",
+      "angle": "region"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.06617721187419243,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "mali",
+   "name": "Mali",
+   "iso": "466",
+   "rank": 8,
+   "model": {
+    "p": 0.06197,
+    "lo": 0.04565,
+    "hi": 0.08733
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.11217129097644282,
+    "samples": [
+     0.09,
+     0.085,
+     0.18
+    ],
+    "confidence": "low",
+    "rationale": "Mali is well above the 1.57% base rate: it is a closed autocracy with a failed coup attempt in May 2025 and recent coups. The headlines show severe violence and junta pressures, but no specific move by officers or elites toward removing the government; they add little to the country-card risk. Estimated chance: 9%.",
+    "signals": [],
+    "calibrated": 0.0430291287822095,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Mali's army and rebel opponents guilty of human rights violations, new report finds",
+      "outlet": "Africanews",
+      "date": "2026-10-19",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Soldiers and mercenaries killed at least 34 civilians in Mali, Amnesty report says",
+      "outlet": "Reuters",
+      "date": "2026-09-29",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Massacre in Mali: Islamic State militants kill at least 48 civilians in Ménaka",
+      "outlet": "The Africa Report",
+      "date": "2026-10-21",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Islamic State-linked militants kill at least 48 civilians in eastern Mali, sources say",
+      "outlet": "Reuters",
+      "date": "2026-10-20",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "Attack by Islamic State-affiliated group in Mali kills 48 people, official says",
+      "outlet": "Associated Press",
+      "date": "2026-10-20",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "More than 40 civilians killed in Mali attack blamed on Islamic State",
+      "outlet": "Africanews",
+      "date": "2026-10-20",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
+      "outlet": "The Guardian",
+      "date": "2026-11-24",
+      "angle": "transition"
+     },
+     {
+      "id": "P8",
+      "title": "Mali: Junta forces retake strategic town of Kidal from separatists",
+      "outlet": "Deutsche Welle",
+      "date": "2026-10-07",
+      "angle": "transition"
+     },
+     {
+      "id": "P9",
+      "title": "Ecowas, Burkina Faso, Mali, Niger meeting: Wetin Alliance of Sahel States proposed cooperation wit Ecowas mean for West Africa",
+      "outlet": "BBC",
+      "date": "2026-10-18",
+      "angle": "region"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.06734254410076508,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "chad",
+   "name": "Chad",
+   "iso": "148",
+   "rank": 9,
+   "model": {
+    "p": 0.05626,
+    "lo": 0.04549,
+    "hi": 0.07113
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.07873922302342855,
+    "samples": [
+     0.06,
+     0.09,
+     0.09
+    ],
+    "confidence": "low",
+    "rationale": "Chad sits well above the 1.57% worldwide base rate: it has a recent coup attempt and repeated attempts since 2000. P1 reports turmoil after Deby’s death and challenges to the military, raising succession risk, though it does not report security forces moving against the government. The other headlines add little direct coup evidence.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Leadership-death turmoil and challenges to the military increase succession risk, without confirming a coup move."
+     }
+    ],
+    "calibrated": 0.03566322139832575,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Chad in turmoil after Deby death as rebels, opposition challenge military",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Niger accuses Chad of drone attack that killed two civilians",
+      "outlet": "Africanews",
+      "date": "2026-10-28",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Niger and Chad’s drone-strike row exposes deep rifts in the Sahel",
+      "outlet": "The Africa Report",
+      "date": "2026-11-09",
+      "angle": "unrest"
+     },
+     {
+      "id": "P4",
+      "title": "France and Chad resume military cooperation as they mend ties",
+      "outlet": "Africanews",
+      "date": "2026-10-30",
+      "angle": "military"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.05986116905866289,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "guinea",
+   "name": "Guinea",
+   "iso": "324",
+   "rank": 10,
+   "model": {
+    "p": 0.0532,
+    "lo": 0.04054,
+    "hi": 0.06103
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.06550834734437182,
+    "samples": [
+     0.08,
+     0.05,
+     0.07
+    ],
+    "confidence": "low",
+    "rationale": "Guinea’s successful 2021 coup and closed-autocracy profile put it above the worldwide 1.57% six-month base rate. With no dated headlines to add specific warning signs, I estimate a 7% chance; uncertainty remains high.",
+    "signals": [],
+    "calibrated": 0.032407149052346367,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.05601073812727377,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "benin",
+   "name": "Benin",
+   "iso": "204",
+   "rank": 11,
+   "model": {
+    "p": 0.05257,
+    "lo": 0.04011,
+    "hi": 0.08678
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.06317507034122224,
+    "samples": [
+     0.07,
+     0.06,
+     0.06
+    ],
+    "confidence": "low",
+    "rationale": "Benin sits above the 1.57% six-month base rate because it had a failed coup attempt in December 2025. Its record of only two attempts since 2000 and no successful coup in 54.1 years temper that increase. With no relevant headlines, the 6% estimate remains uncertain.",
+    "signals": [],
+    "calibrated": 0.0318049043095023,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.05523483828163368,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "nigeria",
+   "name": "Nigeria",
+   "iso": "566",
+   "rank": 12,
+   "model": {
+    "p": 0.0439,
+    "lo": 0.03542,
+    "hi": 0.05803
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.03659585655177709,
+    "samples": [
+     0.035,
+     0.035,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "Nigeria sits above the 1.57% six-month base rate because its country card records a failed coup attempt in October 2025. The recent mass-casualty attacks (P1–P5) add only a small amount: violence is not evidence of security forces moving against the government. No headline reports a coup plot, mutiny, or purge. Estimate: 3.5%.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Major attacks indicate serious insecurity, but not a coup move."
+     },
+     {
+      "ref": "P2",
+      "reading": "Confirms the scale of violence; little direct relevance to coup risk."
+     }
+    ],
+    "calibrated": 0.024061447213782308,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria",
+      "outlet": "Associated Press",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Death toll from attacks in central Nigeria rises to 80, local official says",
+      "outlet": "Reuters",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says",
+      "outlet": "Reuters",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Suspected Boko Haram attack kills at least nine travellers in northeast Nigeria, police say",
+      "outlet": "Reuters",
+      "date": "2026-12-03",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "Gunmen kill more than 40, hundreds missing in Nigeria attack, villagers say",
+      "outlet": "Reuters",
+      "date": "2026-12-01",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "A militant group in Nigeria ramps up homemade drones for attacks on the military",
+      "outlet": "Associated Press",
+      "date": "2026-11-30",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "Nigeria's Army Chief of Staff visits troops in Borno after deaths of 15 soliders",
+      "outlet": "Africanews",
+      "date": "2026-10-18",
+      "angle": "military"
+     },
+     {
+      "id": "P8",
+      "title": "Military aircraft with 32 people on board crashes in southern Nigeria",
+      "outlet": "Associated Press",
+      "date": "2026-10-05",
+      "angle": "military"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.04474313995109184,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "democratic-republic-of-congo",
+   "name": "Democratic Republic of Congo",
+   "iso": "180",
+   "rank": 13,
+   "model": {
+    "p": 0.04215,
+    "lo": 0.04014,
+    "hi": 0.05988
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.061734788322887105,
+    "samples": [
+     0.045,
+     0.065,
+     0.08
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% global base rate is too low for a country with a failed coup in 2024 and six attempts since 2000. Kabila’s political-military group and rebel advances raise concern, but the headlines do not show security forces or ruling elites moving against the government. I estimate 6.5% for the window.",
+    "signals": [
+     {
+      "ref": "P4",
+      "reading": "Kabila’s launch of a political-military group suggests an organized elite challenge, though not a coup attempt."
+     },
+     {
+      "ref": "P7",
+      "reading": "Rebel advances indicate escalating conflict, but do not establish military action against the government."
+     },
+     {
+      "ref": "P11",
+      "reading": "The government’s accusation of a planned attack adds tension, but is not evidence of a coup plot."
+     }
+    ],
+    "calibrated": 0.031428343977430856,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Uganda to withdraw troops from DR Congo town after army chief's threat sparks row",
+      "outlet": "France 24",
+      "date": "2026-11-27",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "DR Congo sentences 66 soldiers to death for fleeing rebel fighting",
+      "outlet": "Africanews",
+      "date": "2026-11-10",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "DR Congo: 66 soldiers sentenced to death for 'cowardice' in conflict with FRN rebels",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-10",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "'Deplorable': Belgium condemns ex-DRC leader Kabila's launch of political-military group",
+      "outlet": "Africanews",
+      "date": "2026-10-22",
+      "angle": "military"
+     },
+     {
+      "id": "P5",
+      "title": "Plane carrying DR Congo military delegation crashes",
+      "outlet": "Al Jazeera",
+      "date": "2026-09-27",
+      "angle": "military"
+     },
+     {
+      "id": "P6",
+      "title": "DRC begins vaccine trial against Ebola strain that has killed thousands",
+      "outlet": "RFI",
+      "date": "2026-12-02",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
+      "outlet": "BBC",
+      "date": "2026-12-01",
+      "angle": "violence"
+     },
+     {
+      "id": "P8",
+      "title": "DR Congo Ebola outbreak: Unrest fuelled by armed groups holds back response",
+      "outlet": "UN News",
+      "date": "2026-11-13",
+      "angle": "violence"
+     },
+     {
+      "id": "P9",
+      "title": "World News in Brief: Civilians killed in DR Congo, Ukrainians wrestle with return, Guterres calls out ‘normalisation’ of force",
+      "outlet": "UN News",
+      "date": "2026-11-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P10",
+      "title": "Ebola outbreak: DR Congo nurse killed in attack as Uganda tightens border",
+      "outlet": "BBC",
+      "date": "2026-10-26",
+      "angle": "violence"
+     },
+     {
+      "id": "P11",
+      "title": "DRC accuses ex-president Kabila of planning 'general attack' on the country",
+      "outlet": "Africanews",
+      "date": "2026-10-18",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.04460885835874629,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "comoros",
+   "name": "Comoros",
+   "iso": "174",
+   "rank": 14,
+   "model": {
+    "p": 0.03914,
+    "lo": 0.02612,
+    "hi": 0.05345
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02797778715799475,
+    "samples": [
+     0.035,
+     0.025,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% worldwide base rate is a starting point. Comoros’s electoral autocracy and nearly 10-year presidential tenure lift risk somewhat, but its last coup attempt was in 2013, and there are no relevant headlines. I estimate a 2.5% chance over the six-month window.",
+    "signals": [],
+    "calibrated": 0.021010395787469445,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.03934067357794979,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "bolivia",
+   "name": "Bolivia",
+   "iso": "068",
+   "rank": 15,
+   "model": {
+    "p": 0.03801,
+    "lo": 0.02707,
+    "hi": 0.04069
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.05485688392750887,
+    "samples": [
+     0.06,
+     0.055,
+     0.05
+    ],
+    "confidence": "low",
+    "rationale": "Bolivia sits above the 1.57% worldwide base rate because of its failed 2024 coup attempt. The November 30 report of military deployment during strikes adds some instability, but does not indicate officers moving against the government. A coup attempt over this six-month window remains unlikely.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Military deployment amid strikes is a modest warning sign, not evidence of a coup plot."
+     }
+    ],
+    "calibrated": 0.02957444289318,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Bolivia orders military deployment as nationwide strikes kick off",
+      "outlet": "Reuters",
+      "date": "2026-11-30",
+      "angle": "military"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.04006083154083978,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "ivory-coast",
+   "name": "Ivory Coast",
+   "iso": "384",
+   "rank": 16,
+   "model": {
+    "p": 0.03504,
+    "lo": 0.02354,
+    "hi": 0.05843
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.033030026459729286,
+    "samples": [
+     0.04,
+     0.03,
+     0.03
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% worldwide base rate is a starting point; Ivory Coast’s long-lived, elderly leader and past coup attempts put it somewhat above that level, though its last attempt was in 2012. The postponed PDCI leadership hearing signals political tension but no military or elite move against the government, so it changes the estimate only slightly.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "A political dispute, but no evidence of security forces or ruling elites moving against the government."
+     }
+    ],
+    "calibrated": 0.022845402476195396,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Ivory Coast court postpones hearing on Tidjane Thiam's election to lead PDCI",
+      "outlet": "Africanews",
+      "date": "2026-10-23",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.035770937429590345,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "myanmar",
+   "name": "Myanmar",
+   "iso": "104",
+   "rank": 17,
+   "model": {
+    "p": 0.03337,
+    "lo": 0.02371,
+    "hi": 0.04651
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.05055488090385356,
+    "samples": [
+     0.04,
+     0.04,
+     0.08
+    ],
+    "confidence": "low",
+    "rationale": "I estimate 4% for the six-month window, above the 1.58% base rate because Myanmar is a military-led autocracy with a history of coups. The headlines describe battlefield violence and strained ASEAN ties, not elite moves against the government, so they do not materially change the estimate.",
+    "signals": [],
+    "calibrated": 0.028362115405443835,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Myanmar military strikes central heartland to crush resistance",
+      "outlet": "Reuters",
+      "date": "2026-12-01",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Myanmar military strikes kill dozens in Rakhine and Kayah states, residents say",
+      "outlet": "Reuters",
+      "date": "2026-11-30",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Myanmar military airstrike on village school kills at least 30 people, opposition says",
+      "outlet": "Reuters",
+      "date": "2026-11-28",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+      "outlet": "The Guardian",
+      "date": "2026-11-28",
+      "angle": "military"
+     },
+     {
+      "id": "P5",
+      "title": "Myanmar's army-backed government calls ASEAN decision 'unfair and imbalanced'",
+      "outlet": "Reuters",
+      "date": "2026-11-21",
+      "angle": "military"
+     },
+     {
+      "id": "P6",
+      "title": "Myanmar's army-backed leader says he is reconsidering ASEAN ties",
+      "outlet": "Reuters",
+      "date": "2026-11-19",
+      "angle": "military"
+     },
+     {
+      "id": "P7",
+      "title": "Malaysia to send thousands of migrants back to Myanmar as PM acknowledges junta’s ‘atrocities’",
+      "outlet": "The Guardian",
+      "date": "2026-11-24",
+      "angle": "transition"
+     },
+     {
+      "id": "P8",
+      "title": "Global News Podcast | Dozens killed in government airstrikes in Myanmar",
+      "outlet": "BBC",
+      "date": "2026-11-29",
+      "angle": "violence"
+     },
+     {
+      "id": "P9",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "outlet": "BBC",
+      "date": "2026-11-28",
+      "angle": "violence"
+     },
+     {
+      "id": "P10",
+      "title": "World Court finds Myanmar forces killed thousands of Rohingya, ruling ongoing",
+      "outlet": "Reuters",
+      "date": "2026-11-19",
+      "angle": "violence"
+     },
+     {
+      "id": "P11",
+      "title": "Myanmar faces historic genocide verdict at UN court over Rohingya massacres",
+      "outlet": "BBC",
+      "date": "2026-11-18",
+      "angle": "violence"
+     },
+     {
+      "id": "P12",
+      "title": "Newborn among 15 killed as Myanmar military strikes maternity clinic and school, sources say",
+      "outlet": "Reuters",
+      "date": "2026-11-02",
+      "angle": "violence"
+     },
+     {
+      "id": "P13",
+      "title": "UN alarmed by reports that Myanmar air strike killed 50",
+      "outlet": "Reuters",
+      "date": "2026-09-29",
+      "angle": "violence"
+     },
+     {
+      "id": "P14",
+      "title": "Myanmar coup | Page 7 of 7",
+      "outlet": "The Guardian",
+      "date": "2026-11-27",
+      "angle": "coup"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.03515031217025594,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "bangladesh",
+   "name": "Bangladesh",
+   "iso": "050",
+   "rank": 18,
+   "model": {
+    "p": 0.03287,
+    "lo": 0.02789,
+    "hi": 0.04395
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.08250761770913263,
+    "samples": [
+     0.1,
+     0.07,
+     0.08
+    ],
+    "confidence": "low",
+    "rationale": "Bangladesh sits well above the 1.57% global base rate: it had a successful coup in 2024 and is a closed autocracy. With no dated headlines indicating new coup-related developments, I make only a modest adjustment; the six-month probability is 8%.",
+    "signals": [],
+    "calibrated": 0.036547985728358816,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.03586954891386113,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "sierra-leone",
+   "name": "Sierra Leone",
+   "iso": "694",
+   "rank": 19,
+   "model": {
+    "p": 0.03264,
+    "lo": 0.02785,
+    "hi": 0.04379
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.05442618293776439,
+    "samples": [
+     0.08,
+     0.05,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "The global six-month base rate is 1.57%. Sierra Leone sits above it because it is an electoral autocracy and had a failed coup attempt in November 2023, within the past five years. With no current headlines pointing to renewed plotting or military moves, the estimate remains modest.",
+    "signals": [],
+    "calibrated": 0.0294550287205018,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.034589572249735745,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "gabon",
+   "name": "Gabon",
+   "iso": "266",
+   "rank": 20,
+   "model": {
+    "p": 0.02996,
+    "lo": 0.02289,
+    "hi": 0.03472
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.048277451790006386,
+    "samples": [
+     0.05,
+     0.045,
+     0.05
+    ],
+    "confidence": "low",
+    "rationale": "Gabon’s successful 2023 coup puts it above the 1.57% worldwide base rate, though the current head of state has been in power for under three years. The October headline is retrospective and adds no evidence of a new threat. I estimate 5% for this six-month window.",
+    "signals": [],
+    "calibrated": 0.02770155500705528,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Conservation after a coup: Former Gabon minister Lee White satisfied about legacy",
+      "outlet": "The Africa Report",
+      "date": "2026-10-14",
+      "angle": "coup"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.03159003258077112,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "equatorial-guinea",
+   "name": "Equatorial Guinea",
+   "iso": "226",
+   "rank": 21,
+   "model": {
+    "p": 0.02665,
+    "lo": 0.01818,
+    "hi": 0.03309
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.058575645326340096,
+    "samples": [
+     0.05,
+     0.05,
+     0.08
+    ],
+    "confidence": "low",
+    "rationale": "Equatorial Guinea sits well above the 1.57% worldwide base rate: it has a history of coup attempts and an exceptionally long-serving, elderly ruler. Its last attempt was in 2017, outside the past five years. The Putin meeting headline gives no specific indication of coup risk, so the estimate remains uncertain.",
+    "signals": [],
+    "calibrated": 0.030588730812486007,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Russia's President Putin hosts counterparts from Mozambique, Libya and Equatorial Guinea",
+      "outlet": "Africanews",
+      "date": "2026-10-28",
+      "angle": "leader"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.028616574144825754,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "togo",
+   "name": "Togo",
+   "iso": "768",
+   "rank": 22,
+   "model": {
+    "p": 0.02555,
+    "lo": 0.01981,
+    "hi": 0.04234
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02656920244053254,
+    "samples": [
+     0.025,
+     0.025,
+     0.03
+    ],
+    "confidence": "low",
+    "rationale": "Togo’s electoral autocracy and three attempts since 2000 put it somewhat above the 1.57% base rate. But its last attempt was in 2009, the current leader’s tenure is under a year, and there are no relevant headlines, so the increase is modest.",
+    "signals": [],
+    "calibrated": 0.020471116585066455,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.026006873014308762,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "afghanistan",
+   "name": "Afghanistan",
+   "iso": "004",
+   "rank": 23,
+   "model": {
+    "p": 0.02553,
+    "lo": 0.01732,
+    "hi": 0.03446
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.034768901973475846,
+    "samples": [
+     0.03,
+     0.035,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% base rate is a low starting point, but the country card’s successful 2021 attempt and closed, Taliban-led regime place Afghanistan above it. The dated headlines describe cross-border violence and an accidental blast, not moves by security forces or elites against the government, so they do not materially change the estimate.",
+    "signals": [],
+    "calibrated": 0.023445731383714006,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Afghanistan: Several killed in blast near middle school after improperly stored mine explosives ignite",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-28",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Pakistan urges Afghanistan to act against militants and denies recruiting Afghan fighters",
+      "outlet": "Associated Press",
+      "date": "2026-10-24",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Afghanistan says 28 fighters killed after crossing from Pakistan; Islamabad denies ties",
+      "outlet": "Reuters",
+      "date": "2026-09-27",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Four civilians killed in Pakistani strikes in Afghanistan, Taliban says",
+      "outlet": "BBC",
+      "date": "2026-09-24",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.02647445981214382,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "syria",
+   "name": "Syria",
+   "iso": "760",
+   "rank": 24,
+   "model": {
+    "p": 0.02462,
+    "lo": 0.01827,
+    "hi": 0.02804
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.040000000000000015,
+    "samples": [
+     0.04,
+     0.04,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "Syria’s closed autocracy and recent leadership transition put it above the 1.57% base rate, but its last listed attempt was in 2013. The fuel-cost protests in P12 add only slight concern; the other headlines describe external violence or aid, not moves against the government. I estimate 4% for the window.",
+    "signals": [
+     {
+      "ref": "P12",
+      "reading": "Fuel-cost protests indicate some pressure, but are not evidence of security forces moving against the government."
+     }
+    ],
+    "calibrated": 0.025171560326803687,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Israeli military says it killed six armed suspects in southern Syria",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Syria cleared to receive US military aid - VOA",
+      "outlet": "Voice of America",
+      "date": "2026-12-04",
+      "angle": "military"
+     },
+     {
+      "id": "P3",
+      "title": "Trump clears Syria to receive US military assistance in latest step towards normalising ties",
+      "outlet": "Reuters",
+      "date": "2026-12-02",
+      "angle": "military"
+     },
+     {
+      "id": "P4",
+      "title": "Syria denies plans to send troops to Yemen as Saudi military ties deepen",
+      "outlet": "Reuters",
+      "date": "2026-11-07",
+      "angle": "military"
+     },
+     {
+      "id": "P5",
+      "title": "Jordan says its military struck 'militant hideouts' in Syria after deadly church attack",
+      "outlet": "Deutsche Welle",
+      "date": "2026-10-26",
+      "angle": "military"
+     },
+     {
+      "id": "P6",
+      "title": "EXCLUSIVE: Family of US journalist killed in Syria turns heat on firms investing in the country",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "Israel Says It Killed 6 Armed Militants in Southern Syria",
+      "outlet": "The New York Times",
+      "date": "2026-12-04",
+      "angle": "violence"
+     },
+     {
+      "id": "P8",
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+      "outlet": "BBC",
+      "date": "2026-12-03",
+      "angle": "violence"
+     },
+     {
+      "id": "P9",
+      "title": "A former Assad aide detained in France over 2013 chemical attack that killed hundreds in Syria",
+      "outlet": "Associated Press",
+      "date": "2026-12-03",
+      "angle": "violence"
+     },
+     {
+      "id": "P10",
+      "title": "Jordan says 'terrorists' killed in Syria in retaliatory strike over church attack",
+      "outlet": "BBC",
+      "date": "2026-10-27",
+      "angle": "violence"
+     },
+     {
+      "id": "P11",
+      "title": "Jordan says it killed more than 20 Islamic State militants in airstrikes on Syria",
+      "outlet": "Reuters",
+      "date": "2026-10-27",
+      "angle": "violence"
+     },
+     {
+      "id": "P12",
+      "title": "Fuel costs, and protests, add to challenge as Syria rebuilds",
+      "outlet": "Christian Science Monitor",
+      "date": "2026-09-28",
+      "angle": "unrest"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.025816982386205212,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "somalia",
+   "name": "Somalia",
+   "iso": "706",
+   "rank": 25,
+   "model": {
+    "p": 0.02287,
+    "lo": 0.01866,
+    "hi": 0.03383
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.01589221247079419,
+    "samples": [
+     0.01,
+     0.016,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Somalia’s closed autocracy raises concern, but it has had no coup attempt since 1991 and the president’s tenure is under four years. The 1.57% base rate is a reasonable anchor. The reports of air strikes and civilian deaths do not indicate elite or security-force moves against the government.",
+    "signals": [],
+    "calibrated": 0.0158209490136577,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "outlet": "The Guardian",
+      "date": "2026-11-30",
+      "angle": "unrest"
+     },
+     {
+      "id": "P2",
+      "title": "The human cost of surging US air strikes in Somalia",
+      "outlet": "Al Jazeera",
+      "date": "2026-10-20",
+      "angle": "unrest"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.022567354838205655,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "mozambique",
+   "name": "Mozambique",
+   "iso": "508",
+   "rank": 26,
+   "model": {
+    "p": 0.02132,
+    "lo": 0.0175,
+    "hi": 0.03244
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.01673153639912273,
+    "samples": [
+     0.013,
+     0.02,
+     0.018
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% base rate and Mozambique’s lack of a coup attempt since 1991 point to a low risk. The opposition trials and reports of interrogation suggest political tension, but do not indicate that security forces or ruling elites are moving against the government; they raise the estimate only slightly.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Reports of interrogation add a little evidence of political tension, but not of a coup move."
+     },
+     {
+      "ref": "P2",
+      "reading": "The opposition leader’s trial signals strain, not action against the government by security forces or elites."
+     }
+    ],
+    "calibrated": 0.01623347380613196,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "In Mozambique, opposition politicians face murder, interrogation",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-05",
+      "angle": "politics"
+     },
+     {
+      "id": "P2",
+      "title": "Mozambique’s top opposition leader is the latest in Africa to go on trial",
+      "outlet": "Associated Press",
+      "date": "2026-11-17",
+      "angle": "politics"
+     },
+     {
+      "id": "P3",
+      "title": "Mozambique's main opposition leader goes on trial over post-election unrest",
+      "outlet": "Reuters",
+      "date": "2026-11-17",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.021167319345182817,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "liberia",
+   "name": "Liberia",
+   "iso": "430",
+   "rank": 27,
+   "model": {
+    "p": 0.02123,
+    "lo": 0.01642,
+    "hi": 0.04557
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.0036343594367306254,
+    "samples": [
+     0.003,
+     0.004,
+     0.004
+    ],
+    "confidence": "low",
+    "rationale": "Liberia’s electoral democracy and absence of coup attempts since 2000 place it below the 1.57% worldwide six-month base rate. The failed 1994 attempt is remote, and the president’s age alone is not a specific coup signal. No relevant headlines were provided.",
+    "signals": [],
+    "calibrated": 0.007582051751971918,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.019003532709666853,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "zimbabwe",
+   "name": "Zimbabwe",
+   "iso": "716",
+   "rank": 28,
+   "model": {
+    "p": 0.02119,
+    "lo": 0.01761,
+    "hi": 0.02911
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.04160450107905833,
+    "samples": [
+     0.04,
+     0.04,
+     0.045
+    ],
+    "confidence": "low",
+    "rationale": "Zimbabwe sits above the 1.57% worldwide base rate: it had a successful coup in 2017 and Mnangagwa has been in power for nearly nine years at age 84. The headlines concern an arrest and a businessman's death, not elite or security-force moves against the government, so they do not materially change the estimate.",
+    "signals": [],
+    "calibrated": 0.025679535759184923,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Robert Mugabe: Son of former Zimbabwe president son Bellarmine Mugabe to be arrested for missing court",
+      "outlet": "BBC",
+      "date": "2026-11-26",
+      "angle": "leader"
+     },
+     {
+      "id": "P2",
+      "title": "Wicknell Chivayo dead: President Emmerson Mnangagwa mourn Zimbabwe businessman wey die wit im wife for helicopter crash",
+      "outlet": "BBC",
+      "date": "2026-10-01",
+      "angle": "leader"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.022411157896729376,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "thailand",
+   "name": "Thailand",
+   "iso": "764",
+   "rank": 29,
+   "model": {
+    "p": 0.02102,
+    "lo": 0.01763,
+    "hi": 0.02355
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.05000000000000001,
+    "samples": [
+     0.05,
+     0.05,
+     0.05
+    ],
+    "confidence": "low",
+    "rationale": "Thailand sits above the 1.57% worldwide six-month baseline given its electoral autocracy, three coup attempts since 2000, and long-serving leadership. But its last attempt was in 2014, and there are no relevant headlines to indicate a near-term trigger. The estimate is 5%.",
+    "signals": [],
+    "calibrated": 0.028202432881864102,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.02252805521595767,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "haiti",
+   "name": "Haiti",
+   "iso": "332",
+   "rank": 30,
+   "model": {
+    "p": 0.02097,
+    "lo": 0.01517,
+    "hi": 0.02453
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.0378850425193496,
+    "samples": [
+     0.03,
+     0.03,
+     0.06
+    ],
+    "confidence": "low",
+    "rationale": "Haiti’s closed autocracy and history of coup attempts put it somewhat above the 1.57% base rate, though its last successful coup was in 2004. P15’s election timetable and P11’s fighting add modest instability, but the headlines show no officers moving against the government. Estimate: 3%.",
+    "signals": [
+     {
+      "ref": "P15",
+      "reading": "Election timetable amid insecurity adds modest political risk, but is not evidence of a coup move."
+     },
+     {
+      "ref": "P11",
+      "reading": "Heavy fighting highlights security strain, not an elite or military challenge to the government."
+     }
+    ],
+    "calibrated": 0.024487299969979393,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Haiti: UN chief condemns Haiti attack that killed 47",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Three Salvadorans killed in Haiti handling explosives in first official deaths since deployment",
+      "outlet": "Reuters",
+      "date": "2026-11-20",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Gangs in Haiti target foreign troops in the biggest attack since a new force began operations",
+      "outlet": "Associated Press",
+      "date": "2026-10-19",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "More than 5,000 people killed or injured in Haiti due to gang violence this year, UN says",
+      "outlet": "BBC",
+      "date": "2026-10-02",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "At least 5,700 killed, wounded in Haiti gang crisis this year: UN",
+      "outlet": "Africanews",
+      "date": "2026-10-02",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "Haiti's security forces raid notorious gang stronghold",
+      "outlet": "BBC",
+      "date": "2026-12-01",
+      "angle": "military"
+     },
+     {
+      "id": "P7",
+      "title": "Three El Salvador soldiers die in explosives accident in Haiti - DW.com",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-30",
+      "angle": "military"
+     },
+     {
+      "id": "P8",
+      "title": "El Salvador’s leader Bukele reveals how 3 Salvadoran soldiers died fighting gangs in Haiti",
+      "outlet": "Associated Press",
+      "date": "2026-11-23",
+      "angle": "military"
+     },
+     {
+      "id": "P9",
+      "title": "Three El Salvador soldiers die in Haiti while handling explosives",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-21",
+      "angle": "military"
+     },
+     {
+      "id": "P10",
+      "title": "Heavy fighting in Haiti as armed forces battle gangs in capital",
+      "outlet": "Africanews",
+      "date": "2026-11-20",
+      "angle": "military"
+     },
+     {
+      "id": "P11",
+      "title": "Heavy fighting erupts in Haiti as armed forces fight gangs to regain control of key corridor",
+      "outlet": "Associated Press",
+      "date": "2026-11-19",
+      "angle": "military"
+     },
+     {
+      "id": "P12",
+      "title": "Widow of Haiti's slain leader Moise to contest presidential election",
+      "outlet": "Reuters",
+      "date": "2026-11-15",
+      "angle": "politics"
+     },
+     {
+      "id": "P13",
+      "title": "Haiti revs up for elections as enrollment closes for presidential and parliamentary candidates",
+      "outlet": "Associated Press",
+      "date": "2026-11-15",
+      "angle": "politics"
+     },
+     {
+      "id": "P14",
+      "title": "El Salvador's Bukele makes a political gamble with a Haiti gang offensive ahead of an election",
+      "outlet": "Associated Press",
+      "date": "2026-11-11",
+      "angle": "politics"
+     },
+     {
+      "id": "P15",
+      "title": "Haiti announces new election dates as 2,000 Salvadoran troops help fight gangs",
+      "outlet": "Associated Press",
+      "date": "2026-10-29",
+      "angle": "politics"
+     },
+     {
+      "id": "P16",
+      "title": "Haiti's ex-president Martelly registers as candidate for upcoming election",
+      "outlet": "Africanews",
+      "date": "2026-10-24",
+      "angle": "politics"
+     },
+     {
+      "id": "P17",
+      "title": "Haiti struggles with rise in kidnappings as general election looms",
+      "outlet": "Associated Press",
+      "date": "2026-10-01",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.022042440661008772,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "honduras",
+   "name": "Honduras",
+   "iso": "340",
+   "rank": 31,
+   "model": {
+    "p": 0.02059,
+    "lo": 0.01772,
+    "hi": 0.02861
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.005848930194504237,
+    "samples": [
+     0.005,
+     0.005,
+     0.008
+    ],
+    "confidence": "low",
+    "rationale": "Honduras is an electoral democracy with no coup attempt since 2009, placing it below the 1.57% worldwide six-month base rate. Reuters reported organized-crime attacks, but no evidence of security forces or ruling elites moving against the government; this does not materially change the estimate.",
+    "signals": [],
+    "calibrated": 0.00960961546781836,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "At least 12 dead in organized crime attacks in Honduras, police spokesman says",
+      "outlet": "Reuters",
+      "date": "2026-11-19",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019055333784910942,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "mauritania",
+   "name": "Mauritania",
+   "iso": "478",
+   "rank": 32,
+   "model": {
+    "p": 0.02057,
+    "lo": 0.01806,
+    "hi": 0.03133
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.028234048490311036,
+    "samples": [
+     0.025,
+     0.03,
+     0.03
+    ],
+    "confidence": "low",
+    "rationale": "Mauritania’s history of four attempts since 2000 puts it above the 1.57% worldwide base rate, but its last successful coup was in 2008 and there are no current headlines pointing to a trigger. I estimate a 3% chance over the six-month window.",
+    "signals": [],
+    "calibrated": 0.021107096057503924,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.02119997715617835,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "angola",
+   "name": "Angola",
+   "iso": "024",
+   "rank": 33,
+   "model": {
+    "p": 0.01993,
+    "lo": 0.01728,
+    "hi": 0.03134
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02012199353618708,
+    "samples": [
+     0.013,
+     0.025,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Angola’s electoral autocracy and nearly nine-year presidential tenure put it somewhat above the 1.57% global base rate, but its last recorded attempt was in 2015. With no relevant headlines, the estimated probability is 2.5%.",
+    "signals": [],
+    "calibrated": 0.01780471031275392,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.020090041084647473,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "cameroon",
+   "name": "Cameroon",
+   "iso": "120",
+   "rank": 34,
+   "model": {
+    "p": 0.01985,
+    "lo": 0.01186,
+    "hi": 0.03195
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02761033801479622,
+    "samples": [
+     0.035,
+     0.03,
+     0.02
+    ],
+    "confidence": "low",
+    "rationale": "Cameroon’s 43-year ruler tenure and age of 93 put it somewhat above the 1.57% base rate because succession can create risks. But there have been no attempts since 2000, and the headline about a tourist killed by elephants is not relevant evidence. The estimate remains uncertain.",
+    "signals": [],
+    "calibrated": 0.020870996153533043,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Swiss tourist killed and British and Americans injured by elephants in Cameroon",
+      "outlet": "The Guardian",
+      "date": "2026-11-25",
+      "angle": "violence"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.020454054766598388,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "pakistan",
+   "name": "Pakistan",
+   "iso": "586",
+   "rank": 35,
+   "model": {
+    "p": 0.01938,
+    "lo": 0.01927,
+    "hi": 0.0341
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02395815163768671,
+    "samples": [
+     0.022,
+     0.025,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Pakistan’s electoral autocracy and prominent military place it somewhat above the 1.57% base rate, but its last recorded attempt was in 2007. Reuters’ reports on the army’s political role (P7, P9) are suggestive, not evidence of a move against the government; the violence headlines do not materially change the estimate.",
+    "signals": [
+     {
+      "ref": "P7",
+      "reading": "Suggests military involvement in political strategy, but not an attempt to remove or seize the government."
+     },
+     {
+      "ref": "P9",
+      "reading": "Shows the military acting independently of parliament in a foreign-policy role, not moving against the government."
+     }
+    ],
+    "calibrated": 0.01943376458186024,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "outlet": "BBC",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+      "outlet": "Reuters",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+      "outlet": "Associated Press",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "Pakistan: Militant attack on mine leaves 8 killed including 3 foreign nationals",
+      "outlet": "Deutsche Welle",
+      "date": "2026-12-06",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "outlet": "BBC",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+      "outlet": "Associated Press",
+      "date": "2026-12-05",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "Jailed Imran Khan may hold key to Pakistan army's plan to split provinces",
+      "outlet": "Reuters",
+      "date": "2026-12-02",
+      "angle": "military"
+     },
+     {
+      "id": "P8",
+      "title": "Pakistan deploys troops in Saudi Arabia, army says",
+      "outlet": "Reuters",
+      "date": "2026-11-29",
+      "angle": "military"
+     },
+     {
+      "id": "P9",
+      "title": "As Munir's military takes on Gulf role, Pakistan's parliament is not involved",
+      "outlet": "Reuters",
+      "date": "2026-10-08",
+      "angle": "military"
+     },
+     {
+      "id": "P10",
+      "title": "Pakistan inflation to ease to 5% to 7% target range during 2027 financial year, says central bank",
+      "outlet": "Reuters",
+      "date": "2026-11-16",
+      "angle": "economy"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019792807887294196,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "philippines",
+   "name": "Philippines",
+   "iso": "608",
+   "rank": 36,
+   "model": {
+    "p": 0.01909,
+    "lo": 0.01441,
+    "hi": 0.02069
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02395815163768671,
+    "samples": [
+     0.025,
+     0.025,
+     0.022
+    ],
+    "confidence": "low",
+    "rationale": "The 1.57% global base rate is a starting point; the Philippines’ history of coup attempts puts it somewhat above that, though its last attempt was in 2007. Duterte’s impeachment proceedings show elite conflict, but the headlines do not indicate military intervention. Protests and foreign recruitment reports add little evidence of a coup attempt.",
+    "signals": [
+     {
+      "ref": "P8",
+      "reading": "Impeachment proceedings indicate political tension, but no military move is reported."
+     },
+     {
+      "ref": "P9",
+      "reading": "The VP’s planned testimony adds evidence of elite conflict, not a coup plot."
+     }
+    ],
+    "calibrated": 0.01943376458186024,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Philippines working with Russia to repatriate Filipinos recruited into its military",
+      "outlet": "Reuters",
+      "date": "2026-12-01",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Hundreds arrested in anti-Trump protests in Philippines amid anger over Iran war and AI pact",
+      "outlet": "The Guardian",
+      "date": "2026-11-17",
+      "angle": "unrest"
+     },
+     {
+      "id": "P3",
+      "title": "American Roosters Fight in the Philippines Despite U.S. Crackdown",
+      "outlet": "The New York Times",
+      "date": "2026-11-16",
+      "angle": "unrest"
+     },
+     {
+      "id": "P4",
+      "title": "Protesters clash with police near Philippines ASEAN summit over Trump visit",
+      "outlet": "Reuters",
+      "date": "2026-11-15",
+      "angle": "unrest"
+     },
+     {
+      "id": "P5",
+      "title": "Philippines summons Chinese ambassador to protest remarks it says threatened force",
+      "outlet": "Associated Press",
+      "date": "2026-10-19",
+      "angle": "unrest"
+     },
+     {
+      "id": "P6",
+      "title": "Philippines arrests 244 suspects in online scam crackdown",
+      "outlet": "Al Jazeera",
+      "date": "2026-10-04",
+      "angle": "unrest"
+     },
+     {
+      "id": "P7",
+      "title": "Thousands of drivers strike in the Philippines over rising fuel prices",
+      "outlet": "Al Jazeera",
+      "date": "2026-09-29",
+      "angle": "unrest"
+     },
+     {
+      "id": "P8",
+      "title": "Philippines' Duterte takes the stand in 'politicised' impeachment trial",
+      "outlet": "Reuters",
+      "date": "2026-12-04",
+      "angle": "politics"
+     },
+     {
+      "id": "P9",
+      "title": "Philippines' VP Duterte to testify in her impeachment trial, lawyer says",
+      "outlet": "Reuters",
+      "date": "2026-11-29",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019507776800167145,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "burundi",
+   "name": "Burundi",
+   "iso": "108",
+   "rank": 37,
+   "model": {
+    "p": 0.01901,
+    "lo": 0.01456,
+    "hi": 0.0311
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02797778715799475,
+    "samples": [
+     0.025,
+     0.035,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Burundi sits above the 1.57% base rate because it is an electoral autocracy with a failed coup attempt in 2015. P1’s exclusion of a major opposition leader raises election-related tension slightly, but none of the headlines indicates military or elite action against the government. I estimate 2.5%.",
+    "signals": [
+     {
+      "ref": "P1",
+      "reading": "Excluding a major opposition leader may increase election tension modestly, but is not evidence of coup mobilization."
+     }
+    ],
+    "calibrated": 0.021010395787469445,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Burundi bars main opposition leader from next year's presidential election",
+      "outlet": "Africanews",
+      "date": "2026-11-27",
+      "angle": "politics"
+     },
+     {
+      "id": "P2",
+      "title": "Ex-opposition leader to stand as independent in Burundi's presidential poll",
+      "outlet": "Africanews",
+      "date": "2026-11-22",
+      "angle": "politics"
+     },
+     {
+      "id": "P3",
+      "title": "Burundi: 11 opposition parties announce support for President Ndayishimiye's re-election bid",
+      "outlet": "Africanews",
+      "date": "2026-11-13",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019638778010815604,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "algeria",
+   "name": "Algeria",
+   "iso": "012",
+   "rank": 38,
+   "model": {
+    "p": 0.01865,
+    "lo": 0.01345,
+    "hi": 0.02587
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.02656920244053254,
+    "samples": [
+     0.025,
+     0.03,
+     0.025
+    ],
+    "confidence": "low",
+    "rationale": "Algeria’s 2019 coup attempt and long-lived leadership place it somewhat above the 1.57% base rate, though the attempt was more than seven years ago. The headlines concern Algeria’s actions in Niger, not moves against Algeria’s government, so they provide little evidence of a domestic coup attempt.",
+    "signals": [],
+    "calibrated": 0.020471116585066455,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Algeria to deploy army units to Niger to protect energy and economic interests",
+      "outlet": "Reuters",
+      "date": "2026-10-26",
+      "angle": "military"
+     },
+     {
+      "id": "P2",
+      "title": "Algeria sent fighter jets to Niger to thwart ‘coup attempt’, president says",
+      "outlet": "Al Jazeera",
+      "date": "2026-10-03",
+      "angle": "coup"
+     },
+     {
+      "id": "P3",
+      "title": "Algeria sent fighter jets to Niger to thwart 'coup attempt', president says - Al Jazeera",
+      "outlet": "Al Jazeera",
+      "date": "2026-10-03",
+      "angle": "coup"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019211999634987712,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "yemen",
+   "name": "Yemen",
+   "iso": "887",
+   "rank": 39,
+   "model": {
+    "p": 0.01834,
+    "lo": 0.01041,
+    "hi": 0.02207
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.034768901973475846,
+    "samples": [
+     0.035,
+     0.03,
+     0.04
+    ],
+    "confidence": "low",
+    "rationale": "I put Yemen above the 1.57% worldwide base rate because of its closed autocracy, conflict and prior attempt, though that attempt was in 2018. The Guardian’s November 5 report that the president sacked officers is a modest warning sign, not evidence of a coup plot. Estimate: 3.5% over the window.",
+    "signals": [
+     {
+      "ref": "P9",
+      "reading": "Sacking officers amid the war may indicate elite friction, but does not establish a move against the government."
+     }
+    ],
+    "calibrated": 0.023445731383714006,
+    "headlines": [
+     {
+      "id": "P1",
+      "title": "Saudi-led coalition says Yemen's Houthis attacked gas facility",
+      "outlet": "Reuters",
+      "date": "2026-11-30",
+      "angle": "violence"
+     },
+     {
+      "id": "P2",
+      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
+      "outlet": "Reuters",
+      "date": "2026-11-29",
+      "angle": "violence"
+     },
+     {
+      "id": "P3",
+      "title": "Saudi Aramco Tower Damaged as Yemen’s Houthis Attack Riyadh",
+      "outlet": "The New York Times",
+      "date": "2026-11-08",
+      "angle": "violence"
+     },
+     {
+      "id": "P4",
+      "title": "More Than 50 Killed in Yemen in One of the Deadliest 24 Hours of the War",
+      "outlet": "The New York Times",
+      "date": "2026-11-08",
+      "angle": "violence"
+     },
+     {
+      "id": "P5",
+      "title": "Yemen: 33 killed in strike near Sanaa, Houthis say",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-07",
+      "angle": "violence"
+     },
+     {
+      "id": "P6",
+      "title": "Yemen: Houthi clashes near Taiz leaves residents in a 'state of panic' as humanitarian crisis worsens",
+      "outlet": "Deutsche Welle",
+      "date": "2026-11-03",
+      "angle": "violence"
+     },
+     {
+      "id": "P7",
+      "title": "After Yemen setback, Saudi Arabia replaces military commander",
+      "outlet": "Reuters",
+      "date": "2026-11-17",
+      "angle": "military"
+     },
+     {
+      "id": "P8",
+      "title": "Syria denies plans to send troops to Yemen as Saudi military ties deepen",
+      "outlet": "Reuters",
+      "date": "2026-11-07",
+      "angle": "military"
+     },
+     {
+      "id": "P9",
+      "title": "Yemen’s president sacks ministers and officers in attempt to turn tide of war",
+      "outlet": "The Guardian",
+      "date": "2026-11-05",
+      "angle": "military"
+     },
+     {
+      "id": "P10",
+      "title": "BBC's Orla Guerin travels with Yemen's southern national security forces through desert battlefield",
+      "outlet": "BBC",
+      "date": "2026-10-13",
+      "angle": "military"
+     },
+     {
+      "id": "P11",
+      "title": "Yemen launches major military operation against Houthis",
+      "outlet": "Deutsche Welle",
+      "date": "2026-10-05",
+      "angle": "military"
+     },
+     {
+      "id": "P12",
+      "title": "Yemen’s Saudi-backed government launches military drive to retake all Houthi-held territory",
+      "outlet": "The Guardian",
+      "date": "2026-10-04",
+      "angle": "military"
+     },
+     {
+      "id": "P13",
+      "title": "Egypt calls for Yemen talks as parliament weighs military support to Saudi Arabia",
+      "outlet": "Reuters",
+      "date": "2026-10-22",
+      "angle": "politics"
+     },
+     {
+      "id": "P14",
+      "title": "PODCAST: Yemen retakes Strait, Spain early election, Nobels (Updated)",
+      "outlet": "Reuters",
+      "date": "2026-10-05",
+      "angle": "politics"
+     },
+     {
+      "id": "P15",
+      "title": "PODCAST: Yemen's Houthi operation, Ukraine targets Russian refineries and Brazil vote",
+      "outlet": "Reuters",
+      "date": "2026-10-05",
+      "angle": "politics"
+     }
+    ]
+   },
+   "pooled": {
+    "p": 0.019261736021321245,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  },
+  {
+   "slug": "colombia",
+   "name": "Colombia",
+   "iso": "170",
+   "rank": 40,
+   "model": {
+    "p": 0.01808,
+    "lo": 0.01272,
+    "hi": 0.02732
+   },
+   "market": null,
+   "analyst": {
+    "raw": 0.03,
+    "samples": [
+     0.03,
+     0.03,
+     0.03
+    ],
+    "confidence": "low",
+    "rationale": "Colombia’s electoral democracy and 69.6 years since its last successful coup point below the 1.57% worldwide base rate. The card also records a failed attempt in January 2025, which raises the estimate, though it conflicts with the claim of no attempts since 2000. No headlines provide further evidence.",
+    "signals": [],
+    "calibrated": 0.021762394637280247,
+    "headlines": []
+   },
+   "pooled": {
+    "p": 0.01880471443163012,
+    "weights": {
+     "model": 0.875,
+     "analyst": 0.12500000000000003
+    },
+    "n": 2,
+    "a": 1.1
+   }
+  }
+ ]
+}

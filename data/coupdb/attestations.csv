@@ -2681,7 +2681,7 @@ event_id,source,source_id,source_outcome,source_date,source_date_precision,sourc
 140-19640401,V-Dem historical regimes,1913,success,1964-03-31,day,golpe non militare: fine di Institutional restructuring
 140-19640401,Colpus,140-1964-4-15,notcoup,1964-04-15,day,legal
 140-19640401,Wikipedia (FR),fr112,success,1964-03-31,day,Humberto de Alencar Castelo Branco João Goulart Coup d'État réussi : coup d'État de 1964 au Brésil
-140-19640401,Wikidata,Q4571496,success,1964-04-01,month,1964 Brazilian military regime
+140-19640401,Wikidata,Q4571496,success,1964-04-01,month,1964 Brazilian coup d'état
 140-19640401,Wikipedia,"140:March 31, 1964: Humberto de Alencar Castelo Branco overthrew",success,1964-03-31,day,"March 31, 1964: Humberto de Alencar Castelo Branco overthrew João Goulart, establishing the 21-year-long dictatorship."
 140-19640401,Wikipedia (DE),de25,success,1964-04-01,day,Das Militär setzte beim Militärputsch in Brasilien 1964 João Goulart als Präsidenten ab und Marschall Humberto Castelo Branco ein.
 140-19640401,Wikipedia,1964:1964 Brazilian coup d'état: Humberto Castelo Branco was inst,success,1964-01-01,year,1964 Brazilian coup d'état: Humberto Castelo Branco was installed as president after a military coup overthrew João Goulart.
@@ -7400,6 +7400,7 @@ event_id,source,source_id,source_outcome,source_date,source_date_precision,sourc
 771-19960520,Wikipedia,771:May 1996: Abu Saleh Mohammad Nasim attempted and failed to o,failed,1996-05-01,month,May 1996: Abu Saleh Mohammad Nasim attempted and failed to overthrow Abdur Rahman Biswas.
 771-19960520,Wikipedia,1996:1996 Bangladeshi coup attempt,failed,1996-01-01,year,1996 Bangladeshi coup attempt
 771-20240805,Powell & Thyne,771-2024-8-5,success,2024-08-05,day,
+771-20240805,Wikipedia,771:5 August 2024: Prime Minister Sheikh Hasina was overthrown b,success,2024-08-05,day,5 August 2024: Prime Minister Sheikh Hasina was overthrown by the military of Bangladesh.
 771-20240805,Wikipedia,2024:2024 Bangladeshi judicial coup allegations: Following the re,plot,2024-01-01,year,"2024 Bangladeshi judicial coup allegations: Following the resignation of Prime Minister Sheikh Hasina in the aftermath of the July revolution, Certain Supreme C"
 771-19751107-2,Colpus,771-1975-11-7,success,1975-11-07,day,
 771-19751107-2,Cline Center,771-1975-11-7,success,1975-11-07,day,
@@ -8830,6 +8831,7 @@ event_id,source,source_id,source_outcome,source_date,source_date_precision,sourc
 220-19520326,Wikidata,Q109019289,success,1952-03-26,day,Q109019289
 220-19540613,Wikidata,Q2998925,success,1954-06-13,day,Coup d'état of Yanaon
 220-19540613,Wikipedia,1954:Coup d'état of Yanaon: A coup d'état led by Dadala Raphael R,success,1954-01-01,year,"Coup d'état of Yanaon: A coup d'état led by Dadala Raphael Ramanayya overthrew French rule in Yanaon, a French colony in India."
+220-19580515,Wikipedia,"220:May 15, 1958: Charles de Gaulle (according to his rival Fran",success,1958-05-15,day,"May 15, 1958: Charles de Gaulle (according to his rival François Mitterrand) triggered the end of the Fourth Republic in a coup d'état.<ref>"
 220-20210101,Wikipedia,220:2021: French security agencies shut down an alleged coup pla,plot,2021-01-01,year,2021: French security agencies shut down an alleged coup plan led by conspiracy theorist .
 220-20210101,Wikipedia,2020:French security agencies shut down an alleged coup plan led ,plot,2020-01-01,year,French security agencies shut down an alleged coup plan led by .
 220-19370101,Wikipedia,1937:France: A Cagoulard plot to install a pro-Nazi government wa,plot,1937-01-01,year,France: A Cagoulard plot to install a pro-Nazi government was foiled by police.
